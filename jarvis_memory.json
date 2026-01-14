@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1768153113751,
+    "text": "hello",
+    "timestamp": 1768153113.7517154,
+    "type": "memory",
+    "access_count": 1,
+    "importance": 0.5,
+    "archived": false
+  },
+  {
+    "id": 1768153157926,
+    "text": "can you remember all my past things.",
+    "timestamp": 1768153157.9263937,
+    "type": "memory",
+    "access_count": 1,
+    "importance": 0.5,
+    "archived": false
+  },
+  {
+    "id": 1768153850951,
+    "text": "who are you",
+    "timestamp": 1768153850.9510274,
+    "type": "memory",
+    "access_count": 1,
+    "importance": 0.5,
+    "archived": false
+  },
+  {
+    "id": 1768154000751,
+    "text": "open Google",
+    "timestamp": 1768154000.7518673,
+    "type": "memory",
+    "access_count": 1,
+    "importance": 0.5,
+    "archived": false
+  },
+  {
+    "id": 1768154017845,
+    "text": "open youtube",
+    "timestamp": 1768154017.8454573,
+    "type": "memory",
+    "access_count": 1,
+    "importance": 0.5,
+    "archived": false
+  }
+]
